@@ -1,7 +1,7 @@
 ---
 layout: archive
 title: ""
-permalink: /project1/
+permalink: /GrantPreludium2018/
 author_profile: true
 ---
 
